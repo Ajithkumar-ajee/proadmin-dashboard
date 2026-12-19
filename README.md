@@ -26,7 +26,7 @@ A modern, responsive SaaS admin dashboard built with React and JavaScript.
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Ajithkumar-ajee/proadmin-dashboard.git
 ```
 
 Install dependencies:
