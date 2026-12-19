@@ -1,0 +1,168 @@
+
+.sidebar {
+  width: 250px;
+  min-width: 250px;
+  height: 100vh;
+
+  background: #17233F;
+  color: #CBD5E1;
+
+  padding: 20px 14px;
+
+  display: flex;
+  flex-direction: column;
+
+  position: sticky;
+  top: 0;
+
+  // Logo
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 0 8px;
+    margin-bottom: 35px;
+
+    h2 {
+      color: #FFFFFF;
+      font-size: 20px;
+      font-weight: 700;
+    }
+  }
+
+  .logo-icon {
+    width: 34px;
+    height: 34px;
+
+    display: grid;
+    place-items: center;
+
+    background: #635BFF;
+    color: #FFFFFF;
+
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 20px;
+  }
+
+  // Navigation
+  &__nav {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  &__menu,
+  &__bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__link {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 11px 12px;
+
+    color: #CBD5E1;
+    text-decoration: none;
+
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+
+    font-size: 14px;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+    }
+
+    &.active {
+      background: #635BFF;
+      color: #FFFFFF;
+    }
+  }
+
+  // Upgrade card
+  &__upgrade {
+    margin-top: 25px;
+    padding: 18px 12px;
+
+    text-align: center;
+
+    background: #26365C;
+    border-radius: 12px;
+
+    color: #FFFFFF;
+
+    h4 {
+      margin: 8px 0 4px;
+      font-size: 14px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: #CBD5E1;
+      font-size: 12px;
+    }
+
+    button {
+      padding: 8px 15px;
+
+      border: none;
+      border-radius: 6px;
+
+      background: #635BFF;
+      color: #FFFFFF;
+
+      cursor: pointer;
+      font-size: 12px;
+    }
+  }
+
+  &__logout {
+    font-family: inherit;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 72px;
+    min-width: 72px;
+    padding: 20px 8px;
+
+    &__logo {
+      justify-content: center;
+      padding: 0;
+
+      h2 {
+        display: none;
+      }
+    }
+
+    &__link {
+      justify-content: center;
+      padding: 12px 0;
+
+      span {
+        display: none;
+      }
+    }
+
+    &__upgrade {
+      display: none;
+    }
+  }
+}

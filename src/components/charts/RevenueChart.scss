@@ -1,0 +1,33 @@
+
+.revenue-chart {
+  width: 100%;
+  background: #FFFFFF;
+
+  padding: 22px;
+
+  border: 1px solid #E5E7EB;
+  border-radius: 14px;
+
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+
+  &__header {
+    margin-bottom: 15px;
+
+    h3 {
+      color: #182230;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    p {
+      margin-top: 5px;
+      color: #94A3B8;
+      font-size: 12px;
+    }
+  }
+
+  &__content {
+    width: 100%;
+    min-width: 0;
+  }
+}
